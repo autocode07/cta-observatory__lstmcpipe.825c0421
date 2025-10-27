@@ -76,10 +76,6 @@ def batch_mc_production_check(
     source_env = batch_config["source_environment"]
     slurm_account = batch_config["slurm_account"]
 
-    for stage, jobids in dict_jobids_all_stages.items():
-        all_pipeline_jobs.append(jobids)
-        debug_log[f"SUMMARY_{stage}"] = jobids
-
     all_pipeline_jobs = ",".join(all_pipeline_jobs)
 
     # Copy lstmcpipe config used to log directory
