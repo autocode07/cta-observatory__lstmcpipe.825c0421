@@ -239,10 +239,12 @@ class SbatchLstMCStage:
         return self.slurm_command
 
     @property
+    @property
     def _valid_stages(self):
+        """TODO: Implement this function"""
         return [
             "r0_to_dl1",
-            "dl1ab",
+            "dl1ab", 
             "merge_dl1",
             "train_test_splitting",
             "train_pipe",
@@ -250,7 +252,7 @@ class SbatchLstMCStage:
             "dl1_to_dl2",
             "dl2_to_irfs",
             "dl2_sens",
-            "dl2_sens_plot",
+            "dl2_sens_plot"
         ]
 
     def compose_wrap_command(self, wrap_command=None, source_env="", backend=""):
